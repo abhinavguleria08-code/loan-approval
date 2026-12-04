@@ -154,4 +154,4 @@ Abhinav Guleria and abhinavguleria08-code
 
 ## Live Demo
 
-You can access my demo from here https://loan-approval-hjostvzsijk59urpp6c5sn.streamlit.app/
+You can access my demo from here - https://loan-approval-hjostvzsijk59urpp6c5sn.streamlit.app/
